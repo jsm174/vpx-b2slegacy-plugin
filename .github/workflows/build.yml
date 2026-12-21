@@ -110,7 +110,7 @@ jobs:
         working-directory: build/${{ matrix.config }}
         run: |
           if [[ "${{ matrix.platform }}" == "windows" ]]; then
-            7z a -r ${ARTIFACT_NAME}.zip b2slegacy
+            7z a ${ARTIFACT_NAME}.zip b2slegacy
           else
             tar czf ${ARTIFACT_NAME}.tar.gz b2slegacy
           fi
